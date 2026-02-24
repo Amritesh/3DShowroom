@@ -1,0 +1,398 @@
+[
+  {
+    "id": "sofa-01",
+    "slug": "glam-velvet-sofa",
+    "name": "Glam Velvet 3-Seater Sofa",
+    "category": "Sofa",
+    "price": 28999,
+    "mrp": 38999,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/glTF-Binary/GlamVelvetSofa.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 210, "w": 88, "h": 82 },
+    "weight": 45,
+    "specs": [
+      "Premium velvet upholstery — stain-resistant",
+      "High-density 40D foam cushions",
+      "Solid hardwood frame construction",
+      "360° removable cushion covers",
+      "3-year structural warranty"
+    ],
+    "description": "A statement-making 3-seater sofa upholstered in luxurious velvet. The deep-button tufting and gold-toned legs add a glamorous touch to any living room. High-density foam ensures lasting comfort.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "GlamVelvetSofa by Wayfair LLC, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa"
+    },
+    "colorOptions": ["Midnight Blue", "Dusty Rose", "Emerald Green"],
+    "status": "active"
+  },
+  {
+    "id": "chair-01",
+    "slug": "sheen-accent-chair",
+    "name": "Sheen Luxury Accent Chair",
+    "category": "Chair",
+    "price": 12999,
+    "mrp": 17999,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/glTF-Binary/SheenChair.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 75, "w": 70, "h": 95 },
+    "weight": 18,
+    "specs": [
+      "Microfibre sheen upholstery — easy clean",
+      "Ergonomic lumbar support",
+      "Solid beech wood legs with anti-scratch pads",
+      "360° swivel base (optional upgrade)",
+      "Available in 6 colour variants"
+    ],
+    "description": "An elegantly sculpted accent chair featuring KhronosGroup's sheen fabric material. Perfect for reading nooks, home offices, or as a living-room conversation chair. Ships fully assembled.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "SheenChair by Wayfair LLC, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair"
+    },
+    "colorOptions": ["Slate Grey", "Cream White", "Terracotta"],
+    "status": "active"
+  },
+  {
+    "id": "chair-02",
+    "slug": "royal-damask-armchair",
+    "name": "Royal Damask Gold Armchair",
+    "category": "Chair",
+    "price": 19499,
+    "mrp": 26000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ChairDamaskPurplegold/glTF-Binary/ChairDamaskPurplegold.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ChairDamaskPurplegold/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 80, "w": 78, "h": 100 },
+    "weight": 22,
+    "specs": [
+      "Damask patterned fabric with gold detailing",
+      "High-back royal design",
+      "Solid teak wood armrests and legs",
+      "Memory foam seat cushion",
+      "Hand-crafted by artisans"
+    ],
+    "description": "An opulent armchair inspired by royal interiors. The intricate damask pattern and purple-gold colour scheme create an instant focal point. Ideal for luxury bedrooms, home libraries, or reception areas.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "ChairDamaskPurplegold by Wayfair LLC, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ChairDamaskPurplegold"
+    },
+    "colorOptions": ["Purple & Gold", "Burgundy & Silver"],
+    "status": "active"
+  },
+  {
+    "id": "bed-01",
+    "slug": "king-platform-bed",
+    "name": "King Size Platform Bed",
+    "category": "Bed",
+    "price": 34999,
+    "mrp": 45999,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/glTF-Binary/SheenChair.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 215, "w": 195, "h": 115 },
+    "weight": 85,
+    "specs": [
+      "King size (6×6.5 ft) platform frame",
+      "Hydraulic storage lift system",
+      "Upholstered headboard with button tufting",
+      "Solid plywood base — 500kg load capacity",
+      "5-year structural warranty"
+    ],
+    "description": "A spacious king-size platform bed with hydraulic storage — perfect for Indian homes needing extra space. The upholstered headboard adds a premium hotel-like aesthetic. Mattress not included.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: SheenChair by Wayfair LLC, CC0 via KhronosGroup. Replace with actual bed model.",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair"
+    },
+    "colorOptions": ["Walnut Brown", "Ivory White", "Charcoal Grey"],
+    "status": "active"
+  },
+  {
+    "id": "wardrobe-01",
+    "slug": "3-door-sliding-wardrobe",
+    "name": "3-Door Sliding Wardrobe",
+    "category": "Wardrobe",
+    "price": 42999,
+    "mrp": 59999,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/glTF-Binary/GlamVelvetSofa.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 210, "w": 60, "h": 240 },
+    "weight": 130,
+    "specs": [
+      "3-panel soft-close sliding doors",
+      "Full-length mirror on center panel",
+      "12 shelves + 2 hanging rods",
+      "Anti-termite treated engineered wood",
+      "10-year manufacturer warranty"
+    ],
+    "description": "A full-height 3-door sliding wardrobe that maximizes every inch of your bedroom. With a built-in mirror, ample shelving, and dual hanging rods, it handles a full family's wardrobe with ease.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: GlamVelvetSofa by Wayfair LLC, CC0 via KhronosGroup. Replace with actual wardrobe model.",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa"
+    },
+    "colorOptions": ["Wenge", "White Gloss", "Oak Wood"],
+    "status": "active"
+  },
+  {
+    "id": "tv-01",
+    "slug": "55-qled-smart-tv",
+    "name": "55\" QLED 4K Smart TV",
+    "category": "TV",
+    "price": 54999,
+    "mrp": 72000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBox/glTF-Binary/BoomBox.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBox/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 124, "w": 8, "h": 73 },
+    "weight": 17,
+    "specs": [
+      "55\" QLED 4K UHD display — 120Hz",
+      "Dolby Vision + HDR10+ certified",
+      "Built-in Google TV with 30+ apps",
+      "4×HDMI 2.1 + 2×USB 3.0 ports",
+      "3-year on-site warranty"
+    ],
+    "description": "Experience cinematic visuals with this 55-inch QLED 4K Smart TV. Quantum dot technology delivers vibrant colours and deep blacks. Powered by Google TV for seamless streaming and smart home integration.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: BoomBox, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox"
+    },
+    "colorOptions": ["Brushed Silver", "Matte Black"],
+    "status": "active"
+  },
+  {
+    "id": "fridge-01",
+    "slug": "double-door-frost-free-fridge",
+    "name": "253L Double Door Frost-Free Fridge",
+    "category": "Fridge",
+    "price": 27999,
+    "mrp": 36500,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/WaterBottle/glTF-Binary/WaterBottle.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/WaterBottle/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 60, "w": 65, "h": 155 },
+    "weight": 52,
+    "specs": [
+      "253L total capacity (190L + 63L)",
+      "5-star BEE energy rating",
+      "Inverter compressor — 10yr warranty",
+      "Smart diagnosis via smartphone app",
+      "Toughened glass shelves — spill-proof"
+    ],
+    "description": "A frost-free double-door refrigerator with advanced inverter compressor technology for energy savings up to 35%. Smart cooling ports maintain uniform temperature throughout. Ideal for families of 3–5 members.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: WaterBottle, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/WaterBottle"
+    },
+    "colorOptions": ["Silver", "Black Matte", "Shiny Steel"],
+    "status": "active"
+  },
+  {
+    "id": "wm-01",
+    "slug": "7kg-front-load-washing-machine",
+    "name": "7 kg Front-Load Washing Machine",
+    "category": "WashingMachine",
+    "price": 31999,
+    "mrp": 44000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 60, "w": 57, "h": 85 },
+    "weight": 62,
+    "specs": [
+      "7 kg wash capacity — 1400 RPM spin",
+      "15 wash programs including woolmark",
+      "Inverter motor — 10-year warranty",
+      "AI-powered load detection & water saving",
+      "WiFi-enabled app control"
+    ],
+    "description": "A premium 7 kg front-load washing machine with AI-powered DirectDrive motor. Whisper-quiet at 46dB — safe for night cycles. Steam hygiene function kills 99.9% of allergens and bacteria.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: ToyCar, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar"
+    },
+    "colorOptions": ["White", "Graphite"],
+    "status": "active"
+  },
+  {
+    "id": "table-01",
+    "slug": "marble-coffee-table",
+    "name": "Marble Top Coffee Table",
+    "category": "Table",
+    "price": 14999,
+    "mrp": 20000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Duck/glTF-Binary/Duck.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Duck/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 120, "w": 60, "h": 45 },
+    "weight": 28,
+    "specs": [
+      "Genuine Italian marble top — 20mm thick",
+      "Stainless steel hairpin legs — powder-coated",
+      "Anti-slip rubber feet",
+      "Marble sealed against stains",
+      "Available in 3 marble finish variants"
+    ],
+    "description": "A sleek marble-top coffee table with minimalist steel hairpin legs. The genuine Italian marble slab adds a luxurious aesthetic while remaining easy to clean. Perfect centrepiece for modern living rooms.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: Duck, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Duck"
+    },
+    "colorOptions": ["Carrara White", "Nero Marquina Black", "Green Forest"],
+    "status": "active"
+  },
+  {
+    "id": "table-02",
+    "slug": "6-seater-dining-set",
+    "name": "6-Seater Dining Table Set",
+    "category": "Table",
+    "price": 49999,
+    "mrp": 68000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ChairDamaskPurplegold/glTF-Binary/ChairDamaskPurplegold.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ChairDamaskPurplegold/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 160, "w": 90, "h": 76 },
+    "weight": 95,
+    "specs": [
+      "Solid sheesham wood table (160×90cm)",
+      "6 upholstered dining chairs included",
+      "Water-resistant lacquer finish",
+      "Extension leaf adds 40cm extra length",
+      "Assembly + delivery included"
+    ],
+    "description": "A classic 6-seater dining set crafted from solid sheesham wood with a durable lacquer finish. Includes six cushioned chairs. The extension leaf accommodates up to 8 guests for festive occasions.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: ChairDamaskPurplegold by Wayfair LLC, CC0 via KhronosGroup. Replace with actual dining set model.",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ChairDamaskPurplegold"
+    },
+    "colorOptions": ["Natural Sheesham", "Dark Walnut"],
+    "status": "active"
+  },
+  {
+    "id": "table-03",
+    "slug": "study-desk-bookshelf",
+    "name": "L-Shaped Study Desk with Bookshelf",
+    "category": "Table",
+    "price": 16999,
+    "mrp": 22000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/AntiqueCamera/glTF-Binary/AntiqueCamera.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/AntiqueCamera/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 140, "w": 60, "h": 150 },
+    "weight": 38,
+    "specs": [
+      "L-shaped workspace (140×60 cm desk area)",
+      "Integrated 4-tier open bookshelf",
+      "Cable management built-in grommets",
+      "Monitor riser shelf included",
+      "Anti-scratch melamine surface"
+    ],
+    "description": "A productivity powerhouse — this L-shaped study desk pairs a spacious work surface with an integrated 4-tier bookshelf. Built-in cable management and a monitor riser create a clean, ergonomic workspace.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "3D demo model: AntiqueCamera, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera"
+    },
+    "colorOptions": ["White", "Oak Finish", "Wenge"],
+    "status": "active"
+  },
+  {
+    "id": "lamp-01",
+    "slug": "iridescent-floor-lamp",
+    "name": "Iridescent Arc Floor Lamp",
+    "category": "Chair",
+    "price": 8499,
+    "mrp": 12000,
+    "model": {
+      "glbUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescenceLamp/glTF-Binary/IridescenceLamp.glb",
+      "posterUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescenceLamp/screenshot/screenshot.jpg"
+    },
+    "dimensionsCm": { "l": 35, "w": 35, "h": 165 },
+    "weight": 5,
+    "specs": [
+      "Iridescent glass shade — hand-blown",
+      "Adjustable arc arm (120–165 cm height)",
+      "E27 bulb socket — LED compatible",
+      "Marble base for stability",
+      "Dimmable switch on cord"
+    ],
+    "description": "A statement floor lamp with a hand-blown iridescent glass shade that casts a mesmerising spectrum of colour. The arc design reaches over sofas and reading chairs with ease. Marble base prevents tipping.",
+    "cta": {
+      "whatsappNumber": "919876543210",
+      "phoneNumber": "+919876543210"
+    },
+    "license": {
+      "type": "CC0",
+      "attribution": "IridescenceLamp by UX3D, CC0 Public Domain, via KhronosGroup glTF Sample Assets",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceLamp"
+    },
+    "colorOptions": ["Iridescent Clear", "Iridescent Amber"],
+    "status": "active"
+  }
+]
